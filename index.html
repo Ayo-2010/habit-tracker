@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Habit Tracker</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<main class="app">
+  <header>
+    <div>
+      <p class="eyebrow">This week</p>
+      <h1>Habit Tracker</h1>
+      <p class="range" id="range">—</p>
+    </div>
+    <form id="addForm">
+      <input id="habitInput" placeholder="New habit" maxlength="32" autocomplete="off">
+      <button type="submit">Add</button>
+    </form>
+  </header>
+
+  <div class="board" id="board">
+    <div class="week-head" id="weekHead"></div>
+    <div class="habits" id="habits"></div>
+  </div>
+
+  <p class="empty" id="empty" hidden>No habits yet. Add one above to start tracking.</p>
+
+  <div class="summary">
+    <span>Weekly completion <strong id="completion">0%</strong></span>
+    <button id="clearBtn" type="button">Clear week</button>
+  </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
