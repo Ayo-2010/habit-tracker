@@ -2,6 +2,14 @@
 
 A weekly habit board with streaks, progress and saved history.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Track any number of habits across the current week
